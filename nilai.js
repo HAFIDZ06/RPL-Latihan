@@ -32,4 +32,18 @@ function hurufMutu(nilai) {
     return "B";
   }
   return "C";
+}function hurufMutu(nilai) {
+  if (nilai >= 85) {
+    return "A";
+  }
+  if (nilai >= 70) {
+    return "B";
+  }
+  if (nilai >= 55) {
+    return "C";
+  }
+  if (nilai >= 40) {
+    return "D";
+  }
+  return "E";
 }
